@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/global.css" />
+    <title>Contact form</title>
+
+   
+  </head>
+  <body>
+    <main>
+      <h1>Contact Us</h1>
+
+      <form>
+        <div>
+          <div class="div-label">
+            <label class="label mobile  " for="first-name">First Name</label>
+            <input class="input mobile" type="text" name="first-name" id="first-name" placeholder="Enter your first Name">
+          </div>
+          <div class="div-label">
+            <label class="label mobile"  for="last-name">Last Name</label>
+            <input class="input mobile" type="text" name="last-name" id="last-name" placeholder="Enter your last name">
+          </div>
+        </div>
+
+        <label class="label" for="email">E-mail</label>
+        <input class="input" type="email" name="email" id="email" placeholder="example@gmail.com">
+
+        <label class="label" for="message">Message</label>
+        <textarea name="message" id="message"></textarea>
+
+        <div id="term-container">
+          <input type="checkbox" name="term" id="term">
+          <label class="label" for="term" id="label-term">I consent to being contacted by the team</label>
+        </div>
+        <button type="submit" id="btn">Submit</button>
+      </form>
+
+    </main>
+    <!-- Contact Us First Name This field is required Last Name This field is
+    required Email Address Please enter a valid email address This field is
+    required Query Type General Enquiry Support Request Please select a query
+    type Message This field is required I consent to being contacted by the team
+    To submit this form, please consent to being contacted Submit Message Sent!
+    Thanks for completing the form. We'll be in touch soon! -->
+  </body>
+</html>
